@@ -77,7 +77,7 @@ in {
   environment.systemPackages = with pkgs;
     [
       zellij
-      waydroid-helper 
+      waydroid-helper
       wl-clipboard
       kitty
       git
@@ -106,7 +106,8 @@ in {
       if primary
       then with pkgs; [ticktick nmap]
       else []
-    ) ++ (
+    )
+    ++ (
       if update_outofspace
       then []
       else with pkgs; [libreoffice-qt]

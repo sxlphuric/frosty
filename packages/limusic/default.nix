@@ -2,7 +2,7 @@
   lib,
   stdenvNoCC,
   appimageTools,
-  fetchurl
+  fetchurl,
 }: let
   pname = "limusic";
   version = "1.4.1";

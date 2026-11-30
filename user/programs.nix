@@ -25,11 +25,12 @@
     ./programs/eza.nix
     ./programs/nheko.nix
   ];
-  home.packages = with pkgs; [
-    nerd-fonts.jetbrains-mono
-    maple-mono.NF-unhinted
+  home.packages = with pkgs;
+    [
+      nerd-fonts.jetbrains-mono
+      maple-mono.NF-unhinted
 
-    kew
+      kew
 
       tela-circle-icon-theme
       bibata-cursors

@@ -78,7 +78,11 @@
       mkNixosConfig = name:
         nixpkgs.lib.nixosSystem {
           system = "x86_64-linux";
-          specialArgs = {inherit inputs; inherit name; inherit update_outofspace;};
+          specialArgs = {
+            inherit inputs;
+            inherit name;
+            inherit update_outofspace;
+          };
           modules = [
             ./generation-config.nix
 
@@ -113,5 +117,5 @@
       nixfx = mkNixosConfig "nixfx";
       mushroom-machine = mkNixosConfig "mushroom-machine";
     };
-      };
-  }
+  };
+}
