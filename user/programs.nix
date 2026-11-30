@@ -31,25 +31,31 @@
 
     kew
 
-    tela-circle-icon-theme
-    bibata-cursors
-    utterly-round-plasma-style
-    darkly
-    kdePackages.qt6ct
-    inputs.niri-scratchpad-flake.packages.${pkgs.stdenv.hostPlatform.system}.default
-    gnome-solanum
-    gnome-calendar
-    tty-clock
-    # xmind
-    imv
-    wl-mirror
-    kdePackages.keysmith
-
-  ] ++ (if update_outofspace then [] else with pkgs; [
-    krita
-    arduino-ide
-    inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
-    supertuxkart
-    prismlauncher
-  ]);
+      tela-circle-icon-theme
+      bibata-cursors
+      utterly-round-plasma-style
+      darkly
+      kdePackages.qt6ct
+      inputs.niri-scratchpad-flake.packages.${pkgs.stdenv.hostPlatform.system}.default
+      gnome-solanum
+      gnome-calendar
+      tty-clock
+      # xmind
+      imv
+      wl-mirror
+      kdePackages.keysmith
+      inputs.limusic.packages.${pkgs.stdenv.hostPlatform.system}.default
+    ]
+    ++ (
+      if update_outofspace
+      then []
+      else
+        with pkgs; [
+          krita
+          arduino-ide
+          inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
+          supertuxkart
+          prismlauncher
+        ]
+    );
 }

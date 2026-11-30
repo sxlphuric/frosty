@@ -51,6 +51,10 @@
       url = "path:packages/sung/";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    limusic = {
+      url = "path:packages/limusic";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = {
