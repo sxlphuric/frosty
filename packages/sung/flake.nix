@@ -6,10 +6,12 @@
   };
 
   outputs = inputs: {
-    packages = builtins.mapAttrs (system: pkgs: {
-      sung = pkgs.callPackage ./default.nix {};
+    packages =
+      builtins.mapAttrs (system: pkgs: {
+        sung = pkgs.callPackage ./default.nix {};
 
-      default = inputs.self.packages.${system}.sung;
-    }) inputs.nixpkgs.legacyPackages;
+        default = inputs.self.packages.${system}.sung;
+      })
+      inputs.nixpkgs.legacyPackages;
   };
 }
