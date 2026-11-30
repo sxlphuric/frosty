@@ -26,10 +26,15 @@ in
   appimageTools.wrapType2 {
     inherit pname version src meta;
 
+    extraPkgs = pkgs: [
+      pkgs.libgpg-error
+    ];
+
     extraInstallCommands = ''
       install -m 444 -D ${appimageContents}/limusic.desktop -t $out/share/applications
       substituteInPlace $out/share/applications/limusic.desktop \
         --replace-fail 'Exec=limusic-app' 'Exec=limusic'
-        cp -r ${appimageContents}/usr/share/icons $out/share
+
+      cp -r ${appimageContents}/usr/share/icons $out/share
     '';
   }

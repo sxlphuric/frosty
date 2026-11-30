@@ -167,6 +167,22 @@
         "type": "github"
       }
     },
+    "limusic": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "path": "packages/limusic",
+        "type": "path"
+      },
+      "original": {
+        "path": "packages/limusic",
+        "type": "path"
+      },
+      "parent": []
+    },
     "niri-scratchpad-flake": {
       "inputs": {
         "flake-utils": "flake-utils_2",
@@ -305,6 +321,7 @@
         "helium": "helium",
         "hjem": "hjem",
         "home-manager": "home-manager",
+        "limusic": "limusic",
         "niri-scratchpad-flake": "niri-scratchpad-flake",
         "nix4nvchad": "nix4nvchad",
         "nixpkgs": "nixpkgs_2",
