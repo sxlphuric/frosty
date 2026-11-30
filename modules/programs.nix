@@ -46,7 +46,7 @@ in {
 
   programs.gamemode.enable = true;
   programs.steam = {
-    enable = primary;
+    enable = true;
     remotePlay.openFirewall = true;
   };
   programs.localsend = {
