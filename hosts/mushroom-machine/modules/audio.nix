@@ -3,8 +3,8 @@
   pkgs,
   ...
 }: let
-alsa-ucm-conf-cros = inputs.alsa-ucm-conf-cros.packages.${pkgs.stdenv.hostPlatform.system}.default;
-in{
+  alsa-ucm-conf-cros = inputs.alsa-ucm-conf-cros.packages.${pkgs.stdenv.hostPlatform.system}.default;
+in {
   environment = {
     systemPackages = [
       pkgs.sof-firmware
