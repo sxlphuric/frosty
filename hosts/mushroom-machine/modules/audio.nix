@@ -2,10 +2,15 @@
   inputs,
   pkgs,
   ...
-}: {
+}: let
+alsa-ucm-conf-cros = inputs.alsa-ucm-conf-cros.packages.${pkgs.stdenv.hostPlatform.system}.default;
+in{
   environment = {
-    systemPackages = [pkgs.sof-firmware];
-    sessionVariables.ALSA_CONFIG_UCM2 = "${inputs.cb-ucm-conf-src}/ucm2";
+    systemPackages = [
+      pkgs.sof-firmware
+      inputs.alsa-ucm-conf-cros.packages.${pkgs.stdenv.hostPlatform.system}.default
+    ];
+    sessionVariables.ALSA_CONFIG_UCM2 = "${alsa-ucm-conf-cros}/share/alsa/ucm2";
   };
   boot.extraModprobeConfig = ''
     options snd-intel-dspcfg dsp_driver=3
