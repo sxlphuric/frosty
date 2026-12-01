@@ -30,6 +30,18 @@
             }
           ];
         };
+        "51-disable-pro-audio" = {
+          "monitor.alsa.rules" = [
+            {
+              matches = [
+                {
+                  "api.alsa.card.name" = "~(sof|avs|acp).*";
+                }
+              ];
+              actions.update-props."api.acp.disable-pro-audio" = true;
+            }
+          ];
+        };
       };
     };
   };
