@@ -18,21 +18,21 @@
         "type": "github"
       }
     },
-    "cb-ucm-conf-src": {
-      "flake": false,
+    "alsa-ucm-conf-cros": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
       "locked": {
-        "lastModified": 1790288922,
-        "narHash": "sha256-ycm4X03WbuGS1xTD6KFgdnN+rpXQYp02SPQI8Ztl07c=",
-        "owner": "WeirdTreeThing",
-        "repo": "alsa-ucm-conf-cros",
-        "rev": "109a49349d5a9cd1a3a3e42c88da67453bc35ce9",
-        "type": "github"
+        "path": "packages/alsa-ucm-conf-cros",
+        "type": "path"
       },
       "original": {
-        "owner": "WeirdTreeThing",
-        "repo": "alsa-ucm-conf-cros",
-        "type": "github"
-      }
+        "path": "packages/alsa-ucm-conf-cros",
+        "type": "path"
+      },
+      "parent": []
     },
     "flake-compat": {
       "flake": false,
@@ -316,7 +316,7 @@
     "root": {
       "inputs": {
         "agenix": "agenix",
-        "cb-ucm-conf-src": "cb-ucm-conf-src",
+        "alsa-ucm-conf-cros": "alsa-ucm-conf-cros",
         "flatpak": "flatpak",
         "helium": "helium",
         "hjem": "hjem",

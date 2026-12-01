@@ -31,10 +31,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     flatpak.url = "github:in-a-dil-emma/declarative-flatpak/latest";
-    cb-ucm-conf-src = {
-      url = "github:WeirdTreeThing/alsa-ucm-conf-cros";
-      flake = false;
-    };
     hjem = {
       url = "github:feel-co/hjem";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -55,6 +51,10 @@
       url = "path:packages/limusic";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    alsa-ucm-conf-cros = {
+      url = "path:packages/alsa-ucm-conf-cros";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = {
@@ -65,7 +65,7 @@
     agenix,
     obsidian-extensions,
     flatpak,
-    cb-ucm-conf-src,
+    alsa-ucm-conf-cros,
     hjem,
     niri-scratchpad-flake,
     plymouth-theme-chromeos,
