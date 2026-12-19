@@ -103,6 +103,8 @@ in {
       dix
       inputs.sung.packages."${stdenv.hostPlatform.system}".default
       playerctl
+      atkinson-hyperlegible
+      atkinson-hyperlegible-next
     ]
     ++ [sddm-astronaut-themed]
     ++ (
@@ -119,6 +121,8 @@ in {
   fonts.packages = [
     pkgs.unscii
     pkgs.nunito
+    pkgs.atkinson-hyperlegible
+    pkgs.atkinson-hyperlegible-next
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
