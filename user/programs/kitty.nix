@@ -22,6 +22,8 @@
 
       copy_on_select = true;
       strip_trailing_spaces = "smart";
+
+      background_opacity = 0.9;
     };
 
     keybindings = {
