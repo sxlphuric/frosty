@@ -167,18 +167,26 @@
           key = "{#light_blue}sh ";
           format = "{pretty-name}";
         }
-        {
+        /*{
           type = "wm";
           keyIcon = "󰘔";
           key = "{#light_cyan}wm ";
           detectPlugin = true;
           format = "{pretty-name}";
-        }
+        }*/
         {
           type = "terminal";
           key = "{#light_blue}ter";
           keyIcon = "󰞷";
           format = "{pretty-name}";
+        }
+        {
+          type = "command";
+          key = "{#light_cyan}np ";
+          keyIcon = "";
+          text = "if [ '$(playerctl status)' = 'Playing' ]; then playerctl metadata --format '{{ artist }} - {{ title }}'; else echo 'nothing rn'; fi;";
+
+          format = "{#light_cyan}";
         }
         /*
           {
