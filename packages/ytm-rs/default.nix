@@ -28,12 +28,11 @@ in
     extraPkgs = pkgs: [
       pkgs.webkitgtk_4_1
       pkgs.libsoup_3
+      pkgs.libayatana-appindicator
     ];
 
     extraInstallCommands = ''
       install -m 444 -D ${appimageContents}/ytm-rs.desktop -t $out/share/applications
-      substituteInPlace $out/share/applications/ytm-rs.desktop \
-        --replace-fail 'Exec=ytm-rs %u' 'Exec=ytm-rs %u'
 
       cp -r ${appimageContents}/usr/share/icons $out/share
     '';
