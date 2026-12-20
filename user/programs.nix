@@ -46,6 +46,7 @@
       wl-mirror
       kdePackages.keysmith
       inputs.limusic.packages.${pkgs.stdenv.hostPlatform.system}.default
+      niri-sidebar
     ]
     ++ (
       if update_outofspace
