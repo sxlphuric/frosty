@@ -2,7 +2,7 @@
 
 [geometry]
 # Width of the sidebar in pixels
-width = 400
+width = 600
 # Height of the sidebar windows
 height = 335
 # Gap between windows in the stack
@@ -17,7 +17,7 @@ right = 10
 # Space from the left edge of the screen
 left = 10
 # Space from the bottom of the screen
-bottom = 10
+bottom = 50
 
 [interaction]
 # Where to put the sidebar, can be "left", "right", "top" or "bottom"
