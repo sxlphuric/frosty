@@ -329,6 +329,7 @@
         "obsidian-extensions": "obsidian-extensions",
         "plymouth-theme-chromeos": "plymouth-theme-chromeos",
         "sung": "sung",
+        "ytm-rs": "ytm-rs",
         "zen-browser": "zen-browser"
       }
     },
@@ -398,6 +399,22 @@
         "repo": "treefmt-nix",
         "type": "github"
       }
+    },
+    "ytm-rs": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "path": "packages/ytm-rs",
+        "type": "path"
+      },
+      "original": {
+        "path": "packages/ytm-rs",
+        "type": "path"
+      },
+      "parent": []
     },
     "zen-browser": {
       "inputs": {
