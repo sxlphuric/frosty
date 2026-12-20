@@ -184,9 +184,9 @@
           type = "command";
           key = "{#light_cyan}np ";
           keyIcon = "";
-          text = "if [ '$(playerctl status)' = 'Playing' ]; then playerctl metadata --format '{{ artist }} - {{ title }}'; else echo 'nothing rn'; fi;";
+          text = "if [ $(playerctl status)' = 'Playing' ]; then playerctl metadata --format '{{ artist }} - {{ title }}'; else echo 'nothing rn'; fi;";
 
-          format = "{#light_cyan}";
+          format = "{#light_cyan}{result}";
         }
         /*
           {
