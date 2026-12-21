@@ -4,7 +4,7 @@
   fetchurl,
 }: let
   pname = "ytm-rs";
-  version = "0.4.2";
+  version = "0.5.0";
 
   meta = {
     description = "Feature rich, native desktop, YouTube Music client.";
@@ -17,7 +17,7 @@
 
   src = fetchurl {
     url = "https://github.com/grapedjuice/ytm-rs/releases/download/v${version}/ytm-rs-${version}-linux-x86_64.AppImage";
-    hash = "sha256-H8rvLCEJhNcjexcrkPX2/gzsf1lrIqN6UqFDQPkY9RI=";
+    hash = "sha256-Ur3W/1pliT9Eo6qln1Yzt2lYUzxn1z/dAAsp9tQ/4jE=";
   };
 
   appimageContents = appimageTools.extract {inherit pname version src;};
@@ -28,7 +28,6 @@ in
     extraPkgs = pkgs: [
       pkgs.webkitgtk_4_1
       pkgs.libsoup_3
-      pkgs.libayatana-appindicator
     ];
 
     extraInstallCommands = ''
