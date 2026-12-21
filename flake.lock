@@ -105,6 +105,22 @@
         "type": "github"
       }
     },
+    "flow-desktop": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "path": "packages/flow-desktop",
+        "type": "path"
+      },
+      "original": {
+        "path": "packages/flow-desktop",
+        "type": "path"
+      },
+      "parent": []
+    },
     "helium": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -318,6 +334,7 @@
         "agenix": "agenix",
         "alsa-ucm-conf-cros": "alsa-ucm-conf-cros",
         "flatpak": "flatpak",
+        "flow-desktop": "flow-desktop",
         "helium": "helium",
         "hjem": "hjem",
         "home-manager": "home-manager",

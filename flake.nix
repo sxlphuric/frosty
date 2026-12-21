@@ -59,6 +59,10 @@
       url = "path:packages/yapfast";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    flow-desktop = {
+          url = "path:packages/flow-desktop";
+          inputs.nixpkgs.follows = "nixpkgs";
+        };
     alsa-ucm-conf-cros = {
       url = "path:packages/alsa-ucm-conf-cros";
       inputs.nixpkgs.follows = "nixpkgs";
