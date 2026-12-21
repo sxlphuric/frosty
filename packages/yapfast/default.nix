@@ -7,7 +7,7 @@
   version = "0.5.1";
 
   meta = {
-    description = "Feature rich, native desktop, YouTube Music client.";
+    description = "A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle.";
     homepage = "https://github.com/yapfast/yapfast";
     downloadPage = "https://github.com/yapfast/yapfast";
     license = lib.licenses.gpl3;
