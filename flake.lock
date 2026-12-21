@@ -329,6 +329,7 @@
         "obsidian-extensions": "obsidian-extensions",
         "plymouth-theme-chromeos": "plymouth-theme-chromeos",
         "sung": "sung",
+        "yapfast": "yapfast",
         "ytm-rs": "ytm-rs",
         "zen-browser": "zen-browser"
       }
@@ -399,6 +400,22 @@
         "repo": "treefmt-nix",
         "type": "github"
       }
+    },
+    "yapfast": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "path": "packages/yapfast",
+        "type": "path"
+      },
+      "original": {
+        "path": "packages/yapfast",
+        "type": "path"
+      },
+      "parent": []
     },
     "ytm-rs": {
       "inputs": {

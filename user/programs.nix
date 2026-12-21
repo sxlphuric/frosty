@@ -47,6 +47,7 @@
       kdePackages.keysmith
       inputs.limusic.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
+      inputs.yapfast.packages.${pkgs.stdenv.hostPlatform.system}.default
       niri-sidebar
     ]
     ++ (
