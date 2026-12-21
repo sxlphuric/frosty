@@ -49,6 +49,7 @@
       inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.yapfast.packages.${pkgs.stdenv.hostPlatform.system}.default
       niri-sidebar
+      concord-tui
     ]
     ++ (
       if update_outofspace
