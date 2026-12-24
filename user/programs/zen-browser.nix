@@ -1,7 +1,6 @@
 {
   programs.zen-browser = {
     enable = true;
-    setAsDefaultBrowser = true;
   };
 
   xdg.desktopEntries.zen-twilight = {
