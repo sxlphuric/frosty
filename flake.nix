@@ -67,6 +67,10 @@
       url = "path:packages/serein";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    donacord = {
+      url = "path:packages/donacord";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     alsa-ucm-conf-cros = {
       url = "path:packages/alsa-ucm-conf-cros";
       inputs.nixpkgs.follows = "nixpkgs";
