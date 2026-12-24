@@ -24,10 +24,11 @@ Frosty is my take on a NixOS configuration built with **flakes**. This is just a
 
 ### Key Features
 
-- ❄️ **Flakes** - Comes with flakes pre-installed
+- ❄️  **Flakes** - Comes with flakes pre-installed
 - 🎞️ **Neovim Support** - Comes with NvChad out of the box
 - 🔐 **Secrets** - Encrypt secrets effortlessly using agenix
 - 🦾 **Robust** - Add multiple configurations for multiple systems
+- ⚡  **Fast install** - Your favorite packages, with AppImages to avoid building
 
 ### Lore
 
