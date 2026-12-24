@@ -26,6 +26,7 @@ spawn-sh-at-startup "niri-switch-daemon"
 spawn-sh-at-startup "niri-screen-time -daemon"
 // Discord WITHOUT the vc overlay
 // spawn-at-startup "equibop"
+spawn-at-startup "yapfast"
 // tellel tel,ly telem merkuro-calendargram
 // spawn-at-startup "app2unit" "AyuGram"
 // Waydroid

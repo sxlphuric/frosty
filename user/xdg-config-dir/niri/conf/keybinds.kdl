@@ -162,7 +162,7 @@ binds {
         spawn "nscratch" "-m" "-a" "-id" "floating-term"
     }
     Mod+S hotkey-overlay-title="Floating discord" {
-        spawn "nscratch" "-m" "-a" "-id" "equibop"
+        spawn "nscratch" "-m" "-a" "-id" "io.github.yapfast.Yapfast"
     }
     Mod+Z {
         spawn-sh "niri-sidebar toggle-window"
