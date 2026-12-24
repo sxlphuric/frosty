@@ -167,13 +167,15 @@
           key = "{#light_blue}sh ";
           format = "{pretty-name}";
         }
-        /*{
+        /*
+          {
           type = "wm";
           keyIcon = "󰘔";
           key = "{#light_cyan}wm ";
           detectPlugin = true;
           format = "{pretty-name}";
-        }*/
+        }
+        */
         {
           type = "terminal";
           key = "{#light_blue}ter";

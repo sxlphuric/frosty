@@ -28,7 +28,6 @@ in
     extraPkgs = pkgs: [
       pkgs.openssl_3_5
       pkgs.libtiff
-
     ];
 
     extraInstallCommands = ''

@@ -57,7 +57,7 @@ in {
   programs.gpu-screen-recorder.enable = true;
   programs.nix-ld.enable = true;
 
-  services.playerctld.enable= true;
+  services.playerctld.enable = true;
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget

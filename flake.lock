@@ -345,11 +345,28 @@
         "nvchad-config": "nvchad-config",
         "obsidian-extensions": "obsidian-extensions",
         "plymouth-theme-chromeos": "plymouth-theme-chromeos",
+        "serein": "serein",
         "sung": "sung",
         "yapfast": "yapfast",
         "ytm-rs": "ytm-rs",
         "zen-browser": "zen-browser"
       }
+    },
+    "serein": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "path": "packages/serein",
+        "type": "path"
+      },
+      "original": {
+        "path": "packages/serein",
+        "type": "path"
+      },
+      "parent": []
     },
     "sung": {
       "inputs": {

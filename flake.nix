@@ -52,17 +52,21 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     ytm-rs = {
-          url = "path:packages/ytm-rs";
-          inputs.nixpkgs.follows = "nixpkgs";
+      url = "path:packages/ytm-rs";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
     yapfast = {
       url = "path:packages/yapfast";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     flow-desktop = {
-          url = "path:packages/flow-desktop";
-          inputs.nixpkgs.follows = "nixpkgs";
-        };
+      url = "path:packages/flow-desktop";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    serein = {
+      url = "path:packages/serein";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     alsa-ucm-conf-cros = {
       url = "path:packages/alsa-ucm-conf-cros";
       inputs.nixpkgs.follows = "nixpkgs";
