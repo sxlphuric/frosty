@@ -23,7 +23,6 @@
         obsidian-style-settings
         obsidian-tasks-plugin
         omnisearch
-        tickticksync
       ];
       themes = with pkgs.obsidianThemes; [
         minimal
