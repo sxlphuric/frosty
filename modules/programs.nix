@@ -57,6 +57,13 @@ in {
   programs.gpu-screen-recorder.enable = true;
   programs.nix-ld.enable = true;
 
+  programs.nh = {
+    enable = true;
+    clean.enable = true;
+    clean.extraArgs = "--keep-since 4d --keep 3";
+    flake = "/home/mushroom/nixos-config";
+  };
+
   services.playerctld.enable = true;
 
   # List packages installed in system profile. To search, run:
