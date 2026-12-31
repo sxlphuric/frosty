@@ -17,6 +17,7 @@
 
   gtk = {
     enable = true;
+    gtk2.enable = false;
     theme = {
       name = "adw-gtk3-dark";
       package = pkgs.adw-gtk3;
