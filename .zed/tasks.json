@@ -8,8 +8,16 @@
     "command": "git add .; sudo nixos-rebuild switch --flake ."
   },
   {
+      "label": "nh: Stage changes, rebuild and replace",
+      "command": "git add .; nh os switch ."
+  },
+  {
     "label": "NixOS Flakes: Stage changes, rebuild and configure bootloader",
     "command": "git add .; sudo nixos-rebuild boot --flake . --install-bootloader"
+  },
+  {
+      "label": "nh: Stage changes, rebuild and configure bootloader",
+      "command": "git add .; nh os boot . --install-bootloader"
   },
   {
     "label": "Alejandra: Format all",
