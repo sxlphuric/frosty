@@ -102,16 +102,10 @@ in {
       kdePackages.kamoso
       qalculate-qt
       agenix
-      rubik
-      inter
       kdePackages.qtmultimedia
-      unscii
-      nunito
       libqalculate
       dix
       playerctl
-      atkinson-hyperlegible
-      atkinson-hyperlegible-next
     ]
     ++ [sddm-astronaut-themed]
     ++ (
@@ -120,11 +114,13 @@ in {
       else with pkgs; [libreoffice-qt]
     );
 
-  fonts.packages = [
-    pkgs.unscii
-    pkgs.nunito
-    pkgs.atkinson-hyperlegible
-    pkgs.atkinson-hyperlegible-next
+  fonts.packages = with pkgs; [
+    unscii
+    nunito
+    atkinson-hyperlegible
+    atkinson-hyperlegible-next
+    rubik
+    inter
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
