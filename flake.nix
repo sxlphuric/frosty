@@ -58,8 +58,6 @@
     obsidian-extensions,
     flatpak,
     hjem,
-    niri-scratchpad-flake,
-    plymouth-theme-chromeos,
     ...
   } @ inputs: {
     nixosConfigurations = let
@@ -85,8 +83,6 @@
             flatpak.nixosModules.default
             home-manager.nixosModules.home-manager
             hjem.nixosModules.default
-            {
-            }
           ];
         };
     in
