@@ -1,6 +1,7 @@
 {
   inputs,
   pkgs,
+  fromFlake,
   ...
 }: {
   boot = {
@@ -18,7 +19,7 @@
     };
     plymouth = {
       theme = "chromeos";
-      themePackages = [inputs.plymouth-theme-chromeos.packages.${pkgs.stdenv.hostPlatform.system}.default];
+      themePackages = [pkgs.plymouth-theme-chromeos];
     };
     consoleLogLevel = 3;
     kernelParams = [

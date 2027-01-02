@@ -1,4 +1,4 @@
-final: prev: let
+inputs: final: prev: let
   inherit (prev) lib;
   pkgsDir = ../packages;
 
@@ -7,6 +7,8 @@ final: prev: let
   extraArgs = {
 
   };
+
+  fromFlake = name: inputs.${name}.packages.${final.stdenv.hostPlatform.system}.default;
 
   discovered =
     lib.filterAttrs
@@ -21,4 +23,7 @@ in
   discovered
   // {
     mkGithubAppImage = final.callPackage ../packages/lib/mkGithubAppImage.nix {};
+    niri-scratchpad = fromFlake "niri-scratchpad-flake";
   }
+  // lib.genAttrs ["agenix" "plymouth-theme-chromeos"
+                   "donacord" "helium"] fromFlake

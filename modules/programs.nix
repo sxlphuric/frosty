@@ -3,6 +3,7 @@
   pkgs,
   lib,
   inputs,
+  fromFlake,
   update_outofspace,
   ...
 }: let
@@ -100,7 +101,7 @@ in {
       kdePackages.kdeconnect-kde
       kdePackages.kamoso
       qalculate-qt
-      inputs.agenix.packages."${stdenv.hostPlatform.system}".default
+      agenix
       rubik
       inter
       kdePackages.qtmultimedia
@@ -113,11 +114,6 @@ in {
       atkinson-hyperlegible-next
     ]
     ++ [sddm-astronaut-themed]
-    ++ (
-      if primary
-      then with pkgs; [ticktick nmap]
-      else []
-    )
     ++ (
       if update_outofspace
       then []

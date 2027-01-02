@@ -37,7 +37,7 @@
       utterly-round-plasma-style
       darkly
       kdePackages.qt6ct
-      inputs.niri-scratchpad-flake.packages.${pkgs.stdenv.hostPlatform.system}.default
+      niri-scratchpad
       gnome-solanum
       gnome-calendar
       tty-clock
@@ -45,7 +45,7 @@
       imv
       wl-mirror
       kdePackages.keysmith
-      inputs.donacord.packages.${pkgs.stdenv.hostPlatform.system}.default
+      donacord
       limusic
       ytm-rs
       yapfast
@@ -61,7 +61,7 @@
         with pkgs; [
           krita
           arduino-ide
-          inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
+          helium
           supertuxkart
           prismlauncher
         ]
