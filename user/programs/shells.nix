@@ -24,7 +24,7 @@
          end
 
          if test (count $argv) -lt 1; or test (count $argv) -gt 2
-             echo "Usage: prefetch_sha256 [--unpack] URL [VERSION]" >&2
+             echo "Usage: fetch_sri [--unpack] URL [VERSION]" >&2
              return 2
          end
 
@@ -70,7 +70,7 @@
         fi
 
         if (( $# < 1 || $# > 2 )); then
-          print -u2 "Usage: prefetch_sha256 [--unpack] URL [VERSION]"
+          print -u2 "Usage: fetch_sri [--unpack] URL [VERSION]"
           return 2
         fi
 
