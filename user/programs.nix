@@ -45,12 +45,12 @@
       imv
       wl-mirror
       kdePackages.keysmith
-      inputs.limusic.packages.${pkgs.stdenv.hostPlatform.system}.default
-      inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
-      inputs.yapfast.packages.${pkgs.stdenv.hostPlatform.system}.default
-      inputs.flow-desktop.packages.${pkgs.stdenv.hostPlatform.system}.default
-      inputs.serein.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.donacord.packages.${pkgs.stdenv.hostPlatform.system}.default
+      limusic
+      ytm-rs
+      yapfast
+      flow-desktop
+      serein
       niri-sidebar
       concord-tui
     ]

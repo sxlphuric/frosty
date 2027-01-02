@@ -18,22 +18,6 @@
         "type": "github"
       }
     },
-    "alsa-ucm-conf-cros": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "packages/alsa-ucm-conf-cros",
-        "type": "path"
-      },
-      "original": {
-        "path": "packages/alsa-ucm-conf-cros",
-        "type": "path"
-      },
-      "parent": []
-    },
     "donacord": {
       "inputs": {
         "nixpkgs": [
@@ -124,22 +108,6 @@
         "type": "github"
       }
     },
-    "flow-desktop": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "packages/flow-desktop",
-        "type": "path"
-      },
-      "original": {
-        "path": "packages/flow-desktop",
-        "type": "path"
-      },
-      "parent": []
-    },
     "helium": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -201,22 +169,6 @@
         "repo": "home-manager",
         "type": "github"
       }
-    },
-    "limusic": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "packages/limusic",
-        "type": "path"
-      },
-      "original": {
-        "path": "packages/limusic",
-        "type": "path"
-      },
-      "parent": []
     },
     "niri-scratchpad-flake": {
       "inputs": {
@@ -401,58 +353,19 @@
     "root": {
       "inputs": {
         "agenix": "agenix",
-        "alsa-ucm-conf-cros": "alsa-ucm-conf-cros",
         "donacord": "donacord",
         "flatpak": "flatpak",
-        "flow-desktop": "flow-desktop",
         "helium": "helium",
         "hjem": "hjem",
         "home-manager": "home-manager",
-        "limusic": "limusic",
         "niri-scratchpad-flake": "niri-scratchpad-flake",
         "nix4nvchad": "nix4nvchad",
         "nixpkgs": "nixpkgs_2",
         "nvchad-config": "nvchad-config",
         "obsidian-extensions": "obsidian-extensions",
         "plymouth-theme-chromeos": "plymouth-theme-chromeos",
-        "serein": "serein",
-        "sung": "sung",
-        "yapfast": "yapfast",
-        "ytm-rs": "ytm-rs",
         "zen-browser": "zen-browser"
       }
-    },
-    "serein": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "packages/serein",
-        "type": "path"
-      },
-      "original": {
-        "path": "packages/serein",
-        "type": "path"
-      },
-      "parent": []
-    },
-    "sung": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "packages/sung/",
-        "type": "path"
-      },
-      "original": {
-        "path": "packages/sung/",
-        "type": "path"
-      },
-      "parent": []
     },
     "systems": {
       "locked": {
@@ -529,38 +442,6 @@
         "repo": "uv2nix",
         "type": "github"
       }
-    },
-    "yapfast": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "packages/yapfast",
-        "type": "path"
-      },
-      "original": {
-        "path": "packages/yapfast",
-        "type": "path"
-      },
-      "parent": []
-    },
-    "ytm-rs": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "packages/ytm-rs",
-        "type": "path"
-      },
-      "original": {
-        "path": "packages/ytm-rs",
-        "type": "path"
-      },
-      "parent": []
     },
     "zen-browser": {
       "inputs": {

@@ -108,7 +108,6 @@ in {
       nunito
       libqalculate
       dix
-      inputs.sung.packages."${stdenv.hostPlatform.system}".default
       playerctl
       atkinson-hyperlegible
       atkinson-hyperlegible-next

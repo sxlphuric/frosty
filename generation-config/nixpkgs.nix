@@ -2,6 +2,7 @@
   nixpkgs = {
     overlays = [
       inputs.obsidian-extensions.overlays.default
+      (import ../overlays)
     ];
 
     config.permittedInsecurePackages = [
