@@ -36,7 +36,7 @@
           nixpkgs.expr = "import (builtins.getFlake \"/home/mushroom/nixos-config\").inputs.nixpkgs { }";
           options = {
             nixos.expr = "(builtins.getFlake \"/home/mushroom/nixos-config\").nixosConfigurations.nixfx.options";
-            home-manager.expr = "(builtins.getFlake \"/home/mushroom/nixos-config\").homeConfigurations.mushroom.options";
+            home-manager.expr = "(builtins.getFlake \"/home/mushroom/nixos-config\").nixosConfigurations.nixfx.options.home-manager.users.type.getSubOptions []";
           };
         };
       };
