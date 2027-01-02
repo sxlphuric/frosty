@@ -33,7 +33,7 @@
     inherit (nixpkgs) lib;
 
     pname = "donacord";
-    version = "1.6.1";
+    version = "1.6.2";
 
     systems = lib.systems.flakeExposed;
     forAllSystems = lib.genAttrs systems;
@@ -45,7 +45,7 @@
         owner = "donacord";
         repo = "donacord";
         tag = version;
-        hash = "sha256-58tIWl/k8ldSzj9mA80Jq7kkZrmyo7aq/MyPpOc9/kc=";
+        hash = "sha256-XNMNsC1xGSmJUy3GR0/S2kkNgV5TvDXRAcGaNoqa4ew=";
       };
 
       workspace = uv2nix.lib.workspace.loadWorkspace {

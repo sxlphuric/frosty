@@ -4,7 +4,7 @@
   fetchurl,
 }: let
   pname = "serein";
-  version = "1.0.0-nightly.20261224.143";
+  version = "1.0.0-nightly.20261231.152";
 
   meta = {
     description = "Tiny, Performant & 100% Native client for Discord made in Rust";
@@ -17,7 +17,7 @@
 
   src = fetchurl {
     url = "https://github.com/ViceVerse-cz/Serein/releases/download/v${version}/serein-v${version}-Linux-X64.AppImage";
-    hash = "sha256-2j2iho8kf/Lu7BOx+MU9AE1BQvvI+dGut2RGOdALU+M=";
+    hash = "sha256-Nh2punGpn8hRkmY2XdM6sxoYaTFCmCMOxz5sqTRv6mw=";
   };
 
   appimageContents = appimageTools.extract {inherit pname version src;};

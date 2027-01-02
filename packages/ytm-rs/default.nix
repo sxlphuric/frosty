@@ -4,7 +4,7 @@
   fetchurl,
 }: let
   pname = "ytm-rs";
-  version = "0.5.0";
+  version = "0.5.2";
 
   meta = {
     description = "Feature rich, native desktop, YouTube Music client.";
@@ -17,7 +17,7 @@
 
   src = fetchurl {
     url = "https://github.com/grapedjuice/ytm-rs/releases/download/v${version}/ytm-rs-${version}-linux-x86_64.AppImage";
-    hash = "sha256-Ur3W/1pliT9Eo6qln1Yzt2lYUzxn1z/dAAsp9tQ/4jE=";
+    hash = "sha256-RJLzj/iqvFUaLjCUmwBbBVycZetb+onx5Qy7kdsd/Sk=";
   };
 
   appimageContents = appimageTools.extract {inherit pname version src;};

@@ -5,7 +5,7 @@
   fetchurl,
 }: let
   pname = "limusic";
-  version = "1.5.0";
+  version = "1.6.0";
 
   meta = {
     description = "Feature rich, native desktop, YouTube Music client.";
@@ -18,7 +18,7 @@
 
   src = fetchurl {
     url = "https://github.com/SimoHypers/limusic/releases/download/v${version}/limusic_${version}_amd64.AppImage";
-    hash = "sha256-RutvHVnzA6bzR9mCs/8pHlctHFvbxXEYXGjp0tIlXtQ=";
+    hash = "sha256-BaJDz/7whzb64q4adQ5I78g+d0ffWs2A83rCs9BnvVc=";
   };
 
   appimageContents = appimageTools.extract {inherit pname version src;};
