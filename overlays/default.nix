@@ -5,7 +5,6 @@ inputs: final: prev: let
   exclude = ["donacord" "plymouth-theme-chromeos"];
 
   extraArgs = {
-
   };
 
   fromFlake = name: inputs.${name}.packages.${final.stdenv.hostPlatform.system}.default;
@@ -25,5 +24,10 @@ in
     mkGithubAppImage = final.callPackage ../packages/lib/mkGithubAppImage.nix {};
     niri-scratchpad = fromFlake "niri-scratchpad-flake";
   }
-  // lib.genAttrs ["agenix" "plymouth-theme-chromeos"
-                   "donacord" "helium"] fromFlake
+  // lib.genAttrs [
+    "agenix"
+    "plymouth-theme-chromeos"
+    "donacord"
+    "helium"
+  ]
+  fromFlake

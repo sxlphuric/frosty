@@ -44,7 +44,7 @@ in {
          or return $status
 
          nix hash convert --hash-algo sha256 --to sri $hash
-    '';
+      '';
     };
     shellAliases = shellAliases;
   };
@@ -86,7 +86,7 @@ in {
         hash=$(nix-prefetch-url --type sha256 "''${unpack[@]}" "$url") || return $?
 
         nix hash convert --hash-algo sha256 --to sri "$hash"
-  '';
+      '';
     };
     shellAliases = shellAliases;
   };
