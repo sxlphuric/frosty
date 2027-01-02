@@ -1,7 +1,7 @@
 {pkgs, ...}: {
   imports = [
-    ./user/services.nix
-    ./user/programs.nix
+    ./user/services
+    ./user/programs
   ];
 
   home.stateVersion = "26.05";

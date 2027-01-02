@@ -1,11 +1,11 @@
 {
   imports = [
-    ./services/tailscale.nix
-    ./services/flatpak.nix
-    ./services/printing.nix
-    ./services/niri-polkit.nix
-    ./services/nohang.nix
-    ./services/crossmacro.nix
+    ./tailscale.nix
+    ./flatpak.nix
+    ./printing.nix
+    ./niri-polkit.nix
+    ./nohang.nix
+    ./crossmacro.nix
   ];
   # List services that you want to enable:
   #

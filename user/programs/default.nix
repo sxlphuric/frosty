@@ -10,20 +10,20 @@
     inputs.zen-browser.homeModules.twilight
     inputs.agenix.homeManagerModules.default
 
-    ./programs/starship.nix
-    ./programs/shells.nix
-    ./programs/kitty.nix
-    ./programs/zed-editor.nix
-    ./programs/zen-browser.nix
-    ./programs/git.nix
-    ./programs/cava.nix
-    ./programs/fastfetch.nix
-    ./programs/obsidian.nix
-    ./programs/nvchad.nix
-    ./programs/sober.nix
-    ./programs/niri.nix
-    ./programs/eza.nix
-    ./programs/nheko.nix
+    ./starship.nix
+    ./shells.nix
+    ./kitty.nix
+    ./zed-editor.nix
+    ./zen-browser.nix
+    ./git.nix
+    ./cava.nix
+    ./fastfetch.nix
+    ./obsidian.nix
+    ./nvchad.nix
+    ./sober.nix
+    ./niri.nix
+    ./eza.nix
+    ./nheko.nix
   ];
   home.packages = with pkgs;
     [

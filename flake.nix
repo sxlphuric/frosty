@@ -74,24 +74,10 @@
             inherit update_outofspace;
           };
           modules = [
-            ./generation-config.nix
+            ./generation-config
 
-            ./hosts/${name}/hardware-configuration.nix
-            ./hosts/${name}/modules/audio.nix
-            ./hosts/${name}/modules/networking.nix
-            ./hosts/${name}/modules/boot.nix
-            ./hosts/${name}/modules/hardware.nix
-            ./hosts/${name}/extra-config.nix
-            ./hosts/${name}/extra-packages.nix
-
-            # common
-            ./modules/firewall.nix
-            ./modules/users.nix
-            ./modules/userland.nix
-            ./modules/sudo.nix
-            ./modules/services.nix
-            ./modules/programs.nix
-            ./modules/boot.nix
+            ./hosts/${name}
+            ./modules
 
             ./hjem.nix
 

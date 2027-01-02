@@ -1,9 +1,9 @@
 {name, ...}: {
   imports = [
-    ./generation-config/home-manager.nix
-    ./generation-config/nixpkgs.nix
-    ./generation-config/options.nix
-    ./generation-config/nix.nix
+    ./home-manager.nix
+    ./nixpkgs.nix
+    ./options.nix
+    ./nix.nix
   ];
 
   system.stateVersion = "26.05";
