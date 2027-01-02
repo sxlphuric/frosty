@@ -15,6 +15,7 @@ in {
     options snd-intel-dspcfg dsp_driver=3
   '';
   services.pulseaudio.enable = false;
+  security.rtkit.enable = true;
   services.pipewire = {
     enable = true;
     alsa.enable = true;
