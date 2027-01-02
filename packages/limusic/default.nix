@@ -7,7 +7,6 @@ mkGithubAppImage rec {
   version = "1.6.0";
   owner = "SimoHypers";
   repo = "limusic";
-  license = lib.licenses.gpl3;
   asset = "limusic_${version}_amd64.AppImage";
   hash = "sha256-BaJDz/7whzb64q4adQ5I78g+d0ffWs2A83rCs9BnvVc=";
   desktopFile = "limusic.desktop";

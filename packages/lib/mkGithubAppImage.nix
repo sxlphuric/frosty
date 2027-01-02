@@ -12,7 +12,7 @@
   hash,
   desktopFile,
   description,
-  license,
+  license ? lib.licenses.gpl3,
   extraPkgs ? _: [],
   postInstall ? "",
 }: let

@@ -7,7 +7,6 @@ mkGithubAppImage rec {
   version = "0.5.2";
   owner = "grapedjuice";
   repo = "ytm-rs";
-  license = lib.licenses.gpl3;
   asset = "ytm-rs-${version}-linux-x86_64.AppImage";
   hash = "sha256-RJLzj/iqvFUaLjCUmwBbBVycZetb+onx5Qy7kdsd/Sk=";
   desktopFile = "ytm-rs.desktop";
