@@ -1,4 +1,10 @@
-{
+let
+  shellAliases = {
+    ls = "eza";
+    la = "eza -la";
+    ll = "eza -l";
+  };
+in {
   programs.fish = {
     enable = true;
     interactiveShellInit = ''
@@ -40,11 +46,7 @@
          nix hash convert --hash-algo sha256 --to sri $hash
     '';
     };
-    shellAliases = {
-      ls = "eza";
-      la = "eza -la";
-      ll = "eza -l";
-    };
+    shellAliases = shellAliases;
   };
   programs.zsh = {
     enable = true;
@@ -86,10 +88,6 @@
         nix hash convert --hash-algo sha256 --to sri "$hash"
   '';
     };
-    shellAliases = {
-      ls = "eza";
-      la = "eza -la";
-      ll = "eza -l";
-    };
+    shellAliases = shellAliases;
   };
 }
