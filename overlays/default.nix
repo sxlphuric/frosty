@@ -19,3 +19,6 @@ in
   builtins.mapAttrs
   (name: _: final.callPackage (pkgsDir + "/${name}") (extraArgs.${name} or {}))
   discovered
+  // {
+    mkGithubAppImage = final.callPackage ../packages/lib/mkGithubAppImage.nix {};
+  }
