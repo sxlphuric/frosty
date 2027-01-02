@@ -1,18 +1,4 @@
 {lib, ...}: {
-  hardware.bluetooth = {
-    enable = true;
-    powerOnBoot = true;
-    settings = {
-      General = {
-        Experimental = true;
-        FastConnectable = true;
-      };
-      Policy = {
-        AutoEnable = true;
-      };
-    };
-  };
-
   environment.etc."libinput/local-overrides.quirks".text = lib.mkForce ''
     [keyd virtual keyboard]
     MatchName=keyd virtual keyboard
