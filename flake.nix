@@ -89,9 +89,7 @@
             }
           ];
         };
-    in {
-      nixfx = mkNixosConfig "nixfx";
-      mushroom-machine = mkNixosConfig "mushroom-machine";
-    };
+    in
+      nixpkgs.lib.genAttrs (builtins.attrNames (builtins.readDir ./hosts)) mkNixosConfig;
   };
 }
